@@ -1,0 +1,17 @@
+{
+  "id": "aventador-svj",
+  "name": "Aventador SVJ",
+  "type": "my-car",
+  "preview": "preview.png",
+  "vehicle": {
+    "brand": "Lamborghini",
+    "model": "Aventador SVJ",
+    "catalogKey": "Catalog-Lamborghini-Aventador SVJ",
+    "paintKey": "Paint-Lamborghini-Aventador SVJ",
+    "finish": "original"
+  },
+  "layout": "My Car default",
+  "layersTopToBottom": ["clock", "vehicle", "date"],
+  "setup": "My Car > Lamborghini > Aventador SVJ > Use in widget > Preview",
+  "compatibility": "Reference preset. CarMuse 1.1.2 loads the vehicle from the v1 manifest and supplies the layout locally. It does not import this file."
+}
